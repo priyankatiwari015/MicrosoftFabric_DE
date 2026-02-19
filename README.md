@@ -1,1 +1,1 @@
-# MicrosoftFabric_DE
+# MicrosoftFabric_DEHands-on project demonstrating end-to-end data engineering workflows using Microsoft Fabric. Includes ELT/ETL pipelines, Lakehouse architecture (Bronze–Silver–Gold layers), PySpark transformations, SQL data validation, Data Wrangler profiling, and exploration of dimensional modeling concepts in Fabric Data Warehouse. Ideal for showcasing modern cloud-based data solutions.
